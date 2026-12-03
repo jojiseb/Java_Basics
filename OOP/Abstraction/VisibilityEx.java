@@ -17,12 +17,7 @@ abstract class VehicleTest {
         if(targetSpeed < 0) {
             this.speedKmh = 0;
         }
-        else if(targetSpeed > 200) {
-            this.speedKmh = 200;
-        }
-        else {
-            this.speedKmh = targetSpeed;
-        }
+        else this.speedKmh = Math.min(targetSpeed, 200);
     }
 
     public void accelerate(int delta) {
