@@ -1,0 +1,33 @@
+Problem statement:
+
+1) Create a data structure to store 5 roll nums ?
+
+    int[] nums = new int[5];
+
+2) Create a data structure to store 5 names ?
+
+    String[] names = new String[5];
+
+Now, Create a Single data structure that can be used to represent 5 roll nums, 5 names, 5 marks ?
+
+A Class is a named group of properties and functions. To combine different properties (roll nums, names, marks) into
+single entity, can use Class.
+
+A Class is a template/blueprint of an object. An Object is an instance of a Class.
+
+Class is a logical construct, Object is a physical reality, which actually occupies space in memory. Class creates a
+data type which you can use to create an object.
+
+Objects are stored in Heap memory and reference variables are stored in Stack memory
+
+
+Variables inside an Object are called Instance variables
+
+
+class Student {
+    int marks;
+    int rollNo;
+    float marks;
+}
+
+

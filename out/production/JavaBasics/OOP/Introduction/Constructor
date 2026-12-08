@@ -1,0 +1,3 @@
+Constructor basically defines what happens when an object gets created.
+Constructor is a function that runs when an Object is created and it allocate variables.
+Helps avoid repeated allocations of values using dot operator for N objects.

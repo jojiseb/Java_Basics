@@ -24,3 +24,10 @@ Objects are stored in Heap memory and reference variables are stored in Stack me
 Variables inside an Object are called Instance variables
 
 
+class Student {
+    int marks;
+    int rollNo;
+    float marks;
+}
+
+
